@@ -1,0 +1,46 @@
+# 📊 Dashboard TechZone
+
+## Descripción
+
+Dashboard interactivo desarrollado para analizar las ventas de una empresa ficticia llamada **TechZone**. El proyecto fue realizado utilizando HTML, CSS, JavaScript y la biblioteca Chart.js como parte de una práctica de Visualización de Datos.
+
+## Tecnologías utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- Chart.js
+
+## Funcionalidades
+
+- Dashboard interactivo.
+- Gráfica de ventas por mes.
+- Gráfica de ventas por sucursal.
+- Gráfica de productos más vendidos.
+- Gráfica de ingresos por categoría.
+- Gráfica de métodos de pago.
+- Indicadores principales (KPIs).
+
+## Estructura del proyecto
+
+Dashboard-TechZone/
+
+├── index.html
+
+├── style.css
+
+├── script.js
+
+└── README.md
+
+## Vista del proyecto
+
+El dashboard muestra el comportamiento de las ventas mediante diferentes tipos de gráficas, facilitando el análisis de la información y apoyando la toma de decisiones.
+
+## Autor
+
+**Alan**
+
+Universidad Tecnológica
+
+2026
