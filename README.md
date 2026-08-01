@@ -19,11 +19,12 @@ Dashboard interactivo desarrollado para analizar las ventas de una empresa ficti
 - Gráfica de productos más vendidos.
 - Gráfica de ingresos por categoría.
 - Gráfica de métodos de pago.
-- Indicadores principales (KPIs).
 
 ## Estructura del proyecto
 
 Dashboard-TechZone/
+
+├── config.js
 
 ├── index.html
 
@@ -37,10 +38,9 @@ Dashboard-TechZone/
 
 El dashboard muestra el comportamiento de las ventas mediante diferentes tipos de gráficas, facilitando el análisis de la información y apoyando la toma de decisiones.
 
-## Autor
+## Equipo 6
 
-**Alan**
-
-Universidad Tecnológica
-
-2026
+-Alan Javier Caamal Hernandez
+-Juan Daniel Almeida Ovando
+-Fernanda Hernandez de la Cruz
+-Eloisa Hernandez de la Cruz
