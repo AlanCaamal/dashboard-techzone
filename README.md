@@ -40,7 +40,7 @@ El dashboard muestra el comportamiento de las ventas mediante diferentes tipos d
 
 ## Equipo 6
 
--Alan Javier Caamal Hernandez
--Juan Daniel Almeida Ovando
--Fernanda Hernandez de la Cruz
--Eloisa Hernandez de la Cruz
+- Alan Javier Caamal Hernandez
+- Juan Daniel Almeida Ovando
+- Fernanda Hernandez de la Cruz
+- Eloisa Hernandez de la Cruz
