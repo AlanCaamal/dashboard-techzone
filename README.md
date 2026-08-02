@@ -1,4 +1,4 @@
-# 📊 Dashboard TechZone
+# Dashboard TechZone
 
 ## Descripción
 
